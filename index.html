@@ -353,7 +353,7 @@ li.it.ed-pr + li.it { border-top: 0 }
   const MC = ["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
   const DS = ["dom","seg","ter","qua","qui","sex","sáb"];
   const ORDER = ["2026-09","2026-10","2026-11","2026-12","2027-01","2027-02","2027-03","2027-04","2027-05","2027-06","2027-07","2027-08","2027-09","2027-10","2027-11","2027-12"];
-  const MCOL = {"Geral":"#3d3d3a","GCs":"#3b7d4f","Logos":"#5a4f9c","Casais & Famílias (B1+)":"#b0563f","Mulheres":"#a33d6d","Homens (Alcateia)":"#2f5d8a","BASE":"#c27a1e","BASE Teen":"#c27a1e","JUMP":"#8a6d1f","ED":"#2e8a8a","Pastoral":"#6b6a66","Liderança":"#6b6a66"};
+  const MCOL = {"Geral":"#3d3d3a","GCs":"#3b7d4f","Logos":"#5a4f9c","Casais & Famílias (B1+)":"#b0563f","Mulheres":"#a33d6d","Homens":"#2f5d8a","BASE":"#c27a1e","BASE Teen":"#c27a1e","JUMP":"#8a6d1f","ED":"#2e8a8a","Pastoral":"#6b6a66","Liderança":"#6b6a66"};
   const $ = id => document.getElementById(id);
   const P = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
   const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
